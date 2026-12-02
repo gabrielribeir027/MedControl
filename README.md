@@ -1,5 +1,5 @@
 
-# 🏥 MED_CONTROL — Sistema de Gerenciamento de Atendimentos
+# 🏥 MedControl — Sistema de Gerenciamento de Atendimentos
 
 Projeto desenvolvido em **VisualG**, com o objetivo de simular um sistema de gerenciamento de atendimentos médicos, permitindo o cadastro, a consulta e o acompanhamento de pacientes por meio de uma fila de atendimento.
 
